@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<!-- SPDX-FileCopyrightText: 2026-present Kaspar Winckler -->
+<!-- SPDX-License-Identifier: GPL-3.0-or-later -->
+<addons>
+<addon id="kaster.repository" name="Kaster Repository" version="0.0.1" provider-name="Kaster">
+    <extension point="xbmc.addon.repository" name="Kaster Repository">
+        <dir>
+            <info compressed="false">https://raw.githubusercontent.com/KasparWinckler/kaster.repository/refs/heads/main/addons.xml</info>
+            <checksum>https://raw.githubusercontent.com/KasparWinckler/kaster.repository/refs/heads/main/addons.xml.md5</checksum>
+            <datadir zip="true">https://raw.githubusercontent.com/KasparWinckler/kaster.repository/refs/heads/main/addons</datadir>
+        </dir>
+    </extension>
+    <extension point="xbmc.addon.metadata">
+        <summary>Kaster Framework Repository</summary>
+        <description>Repository for Kaster framework addons.</description>
+        <platform>all</platform>
+    </extension>
+</addon>
+</addons>
