@@ -15,6 +15,29 @@
         <platform>all</platform>
     </extension>
 </addon>
+<addon id="kaster.plugin.radiofrance" name="Radio France" version="0.0.1" provider-name="Kaspar Winckler">
+  <requires>
+    <import addon="xbmc.python" version="3.1.0" />
+    <import addon="kaster.framework" version="0.0.1" />
+  </requires>
+  <extension point="xbmc.python.pluginsource" library="plugin.py">
+    <provides>audio</provides>
+  </extension>
+  <extension point="xbmc.addon.metadata">
+    <summary lang="fr_FR">Radio France en direct</summary>
+    <summary lang="en_GB">Radio France live</summary>
+    <description lang="fr_FR">Écoutez les stations de Radio France en direct.</description>
+    <description lang="en_GB">Listen to Radio France stations live.</description>
+    <platform>all</platform>
+    <license>GPL-3.0-or-later</license>
+    <source></source>
+    <news>
+    </news>
+    <assets>
+      <icon>resources/images/radiofrance.png</icon>
+    </assets>
+  </extension>
+</addon>
 <addon id="kaster.plugin.rtl_letzebuerg" name="RTL Lëtzebuerg" version="0.0.1" provider-name="Kaspar Winckler">
   <requires>
     <import addon="xbmc.python" version="3.1.0" />
