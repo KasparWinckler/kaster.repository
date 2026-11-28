@@ -5,6 +5,13 @@
             "tags": [
                 "0.0.1"
             ]
+        },
+                {
+            "repo": "KasparWinckler/kaster.framework",
+            "tags": [
+                "0.0.1"
+            ]
         }
+
     ]
 }
