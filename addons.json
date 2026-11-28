@@ -1,17 +1,22 @@
 {
     "addons": [
         {
-            "repo": "KasparWinckler/kaster.repository",
-            "tags": [
-                "0.0.1"
-            ]
-        },
-                {
             "repo": "KasparWinckler/kaster.framework",
             "tags": [
                 "0.0.1"
             ]
+        },
+        {
+            "repo": "KasparWinckler/kaster.plugin.rtl_letzebuerg",
+            "tags": [
+                "0.0.1"
+            ]
+        },
+        {
+            "repo": "KasparWinckler/kaster.repository",
+            "tags": [
+                "0.0.1"
+            ]
         }
-
     ]
 }
