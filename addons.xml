@@ -15,7 +15,7 @@
         <platform>all</platform>
     </extension>
 </addon>
-<addon id="kaster.plugin.radiofrance" name="Radio France" version="0.0.1" provider-name="Kaspar Winckler">
+<addon id="kaster.plugin.radiofrance" name="Radio France" version="0.0.2" provider-name="Kaspar Winckler">
   <requires>
     <import addon="xbmc.python" version="3.1.0" />
     <import addon="kaster.framework" version="0.0.1" />
