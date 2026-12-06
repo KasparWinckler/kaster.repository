@@ -31,6 +31,12 @@
             ]
         },
         {
+            "repo": "KasparWinckler/service.soloist",
+            "tags": [
+                "0.0.1"
+            ]
+        },
+        {
             "repo": "Opvolger/plugin.video.uzg",
             "tags": [
                 "4.2.4"
