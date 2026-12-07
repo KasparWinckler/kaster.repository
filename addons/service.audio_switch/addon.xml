@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<!-- SPDX-License-Identifier: GPL-3.0-or-later -->
+<!-- Copyright (C) 2026 Kaspar Winckler -->
+<addon id="service.audio_switch" name="Audio Switch" version="0.2.0" provider-name="Kaspar Winckler">
+  <requires>
+    <import addon="xbmc.python" version="3.0.1"/>
+  </requires>
+  <extension point="xbmc.service" library="service.py"/>
+  <extension point="xbmc.python.script" library="script.py">
+    <provides>executable</provides>
+  </extension>
+  <extension point="xbmc.addon.metadata">
+    <summary lang="en_GB">Automatically switch audio output devices</summary>
+    <description lang="en_GB">Automatically switches Kodi's audio output to your preferred devices for audio and video playback.</description>
+    <platform>all</platform>
+    <license>GPL-3.0-or-later</license>
+    <assets>
+      <icon>resources/images/icon.png</icon>
+    </assets>
+  </extension>
+</addon>
