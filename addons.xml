@@ -122,7 +122,7 @@
   </extension>
 </addon>
 <!-- Copyright (C) 2026 Kaspar Winckler -->
-<addon id="service.audio_switch" name="Audio Switch" version="0.2.0" provider-name="Kaspar Winckler">
+<addon id="service.audio_switch" name="Audio Switch" version="0.2.1" provider-name="Kaspar Winckler">
   <requires>
     <import addon="xbmc.python" version="3.0.1"/>
   </requires>
