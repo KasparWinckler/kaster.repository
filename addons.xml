@@ -143,7 +143,7 @@
   </extension>
 </addon>
 <!-- Copyright (C) 2026 Kaspar Winckler -->
-<addon id="service.soloist" name="Soloist" version="0.0.6" provider-name="Kaspar Winckler">
+<addon id="service.soloist" name="Soloist" version="0.0.7" provider-name="Kaspar Winckler">
     <requires>
         <import addon="xbmc.python" version="3.1.0"/>
     </requires>
