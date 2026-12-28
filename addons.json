@@ -3,25 +3,25 @@
         {
             "repo": "KasparWinckler/kaster.framework",
             "tags": [
-                "0.0.8"
+                "0.0.9"
             ]
         },
         {
             "repo": "KasparWinckler/kaster.plugin.france_tv",
             "tags": [
-                "0.0.6"
+                "0.0.7"
             ]
         },
         {
             "repo": "KasparWinckler/kaster.plugin.radiofrance",
             "tags": [
-                "0.0.8"
+                "0.0.9"
             ]
         },
         {
             "repo": "KasparWinckler/kaster.plugin.rtl_letzebuerg",
             "tags": [
-                "0.0.4"
+                "0.0.5"
             ]
         },
         {
