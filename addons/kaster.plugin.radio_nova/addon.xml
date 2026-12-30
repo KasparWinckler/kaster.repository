@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<!--
+  SPDX-FileCopyrightText: 2026-present Kaspar Winckler
+  SPDX-License-Identifier: GPL-3.0-or-later
+-->
+<addon id="kaster.plugin.radio_nova" name="Radio Nova" version="0.0.1" provider-name="Kaspar Winckler">
+    <requires>
+        <import addon="kaster.framework" version="0.0.10"/>
+    </requires>
+    <extension point="xbmc.python.pluginsource" library="plugin.py">
+        <provides>audio</provides>
+    </extension>
+    <extension point="xbmc.addon.metadata">
+        <summary lang="en_GB">Listen to Radio Nova and its live web radios</summary>
+        <summary lang="fr_FR">Écoutez Radio Nova et ses webradios en direct</summary>
+        <description lang="en_GB">Stream Radio Nova live alongside all its thematic web radios (Nova Classics, Nova Sono Mondiale, Nouvo Nova, Nova Danse, Nova Reggae, Nova Soul, Nova Hip-Hop, Nova la nuit, Santa Nova).</description>
+        <description lang="fr_FR">Accédez au direct de Radio Nova ainsi qu'à toutes ses webradios thématiques (Nova Classics, Nova Sono Mondiale, Nouvo Nova, Nova Danse, Nova Reggae, Nova Soul, Nova Hip-Hop, Nova la nuit, Santa Nova).</description>
+        <platform>all</platform>
+        <license>GPL-3.0-or-later</license>
+        <assets>
+            <icon>resources/images/icon.png</icon>
+            <fanart>resources/images/fanart.jpg</fanart>
+        </assets>
+    </extension>
+</addon>

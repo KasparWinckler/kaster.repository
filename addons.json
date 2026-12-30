@@ -19,6 +19,12 @@
             ]
         },
         {
+            "repo": "KasparWinckler/kaster.plugin.radio_nova",
+            "tags": [
+                "0.0.1"
+            ]
+        },
+        {
             "repo": "KasparWinckler/kaster.plugin.rtl_letzebuerg",
             "tags": [
                 "0.0.5"
